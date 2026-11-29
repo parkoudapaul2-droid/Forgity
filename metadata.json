@@ -1,0 +1,6 @@
+{
+  "name": "Forge 2D — Moteur & Studio de Jeu 2D",
+  "description": "Moteur de jeu 2D complet dans le navigateur avec éditeur de scène visuel, physique AABB, comportements, scripts en direct, audio synthétisé et export HTML5 autonome.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
